@@ -105,4 +105,4 @@ Mostra os últimos 10 registros coletados.
 Marcello Henrique
 
 Projeto desenvolvido como parte da disciplina **Arquitetura e Protocolos IoT**.  
-Criado com ❤️ em Python + Streamlit.
+Criado em Python + Streamlit.
